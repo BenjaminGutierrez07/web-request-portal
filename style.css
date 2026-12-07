@@ -84,13 +84,13 @@ section {
 }
 
 .submit-request svg,
-.view-requests svg {
+.view-requests svg, .links-requests svg {
     width: 50px;
     height: 50px;
 }
 
 .submit-request,
-.view-requests {
+.view-requests, .links-requests {
     text-decoration: none;
     color: var(--text-primary);
     padding: 1rem;
@@ -114,6 +114,17 @@ footer {
     padding: 0.5rem 1rem;
     text-align: center;
 }
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* Login.html CSS */
@@ -178,6 +189,24 @@ button {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* Submit-request.html CSS */
 .submit-content {
     display: flex;
@@ -216,6 +245,26 @@ textarea {
     min-height: 150px;
     resize: vertical;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /* Admin style */
@@ -265,6 +314,59 @@ td select {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+/* Links.html CSS */
+.welcome-section {
+    padding-bottom: 1rem;
+}
+.links-section {
+    border-top: 5px solid #061f38;
+    padding-bottom: 1rem; 
+}
+.list-left { 
+    text-align: left;
+    width: fit-content;
+    list-style-position: inside;
+    margin-left: clamp(1rem, 20vw, 30rem);
+}
+.link-button {
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.link-button:hover {
+  background-color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* Responsive: pantallas pequeñas (celulares) */
 @media (max-width: 600px) {
     header {
@@ -295,7 +397,7 @@ td select {
         width: 100%;
     }
 
-    button {
+    button:not(.link-button) {
         width: 100%;
         height: 44px;
     }
