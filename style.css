@@ -341,6 +341,9 @@ td select {
     margin-left: clamp(1rem, 20vw, 30rem);
 }
 .link-button {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #0d5ba8;
     color: white;
     border: none;
     padding: 0.75rem 1.5rem;
