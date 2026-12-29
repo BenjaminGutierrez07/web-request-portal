@@ -376,6 +376,12 @@ td select {
 img {
     width: 550px;
     height: 600px;
+    border: 5px solid #061f38;
+    border-radius: 15px;
+}
+.SigloXX, .los-angeles, .los-angelesBurger, .los-angelesIce {
+    border-bottom: 5px solid #09f;
+    padding-bottom: 1rem;
 }
 
 
